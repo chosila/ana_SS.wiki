@@ -48,3 +48,4 @@ combine -M FitDiagnostics <linkto card> --setParameterRanges <POI>=<range> --set
 * You need to change line 89 to be a dictionary that's `{<link to your fit diagnostics root file> : <list of bins from the combine card> }`  
 * You need to also change line 71 to be your correct x label name.  
 * Line 113 can be changed if you want the plots to be saved in a different location than tmp. I just have it like that so it doesn't over write my old plots when i'm testing.  
+* Usage is `python MakePostfitFigures.py`
